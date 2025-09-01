@@ -6,7 +6,7 @@ const PORT = 3000;
 
 app.use(bodyParser.json());
 
-// Hardcoded product list
+
 const products = [
   { id: 1, name: "Bottle", price: 250 },
   { id: 2, name: "Bag", price: 500 },
